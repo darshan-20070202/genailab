@@ -1,0 +1,26 @@
+# Experiment 1: Result and Output
+
+## Sample Input
+```python
+prompt = "Artificial Intelligence will transform the future of"
+```
+
+## Sample Terminal Output
+```text
+Loading pre-trained GPT-2 pipeline...
+
+==================================================
+--- Generated Text 1 ---
+Artificial Intelligence will transform the future of healthcare, education,
+and transportation by enabling smarter decision making and automating
+repetitive tasks across industries.
+
+--- Generated Text 2 ---
+Artificial Intelligence will transform the future of work by creating new
+job roles while automating routine processes in manufacturing and services.
+
+==================================================
+```
+
+## Result
+A text generation application using the pre-trained GPT-2 foundation model was successfully developed, and coherent text was generated from a given prompt using sampling-based decoding strategies (`top_k`, `top_p`, `temperature`).

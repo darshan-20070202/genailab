@@ -1,0 +1,31 @@
+# Experiment 2: Result and Output
+
+## Sample Terminal Output
+```text
+=== Zero-shot Prompting ===
+Classify the sentiment of this review as Positive or Negative: 'The product quality is excellent!'
+Sentiment: Positive
+
+--------------------------------------------------
+
+=== Few-shot Prompting ===
+Review: 'I loved this movie, it was fantastic.'
+Sentiment: Positive
+Review: 'The service was slow and disappointing.'
+Sentiment: Negative
+Review: 'The product quality is excellent!'
+Sentiment: Positive
+
+--------------------------------------------------
+
+=== Chain-of-Thought Prompting ===
+Q: A shop had 15 apples. It sold 6 and then received 10 more. How many apples now?
+A: Let's think step by step. 15 - 6 = 9. 9 + 10 = 19. The answer is 19.
+Q: A library had 120 books. It lent out 45 and bought 30 new books. How many books now?
+A: Let's think step by step. 120 - 45 = 75. 75 + 30 = 105. The answer is 105.
+
+--------------------------------------------------
+```
+
+## Result
+Zero-shot, few-shot, and chain-of-thought prompting strategies were implemented and evaluated. The intermediate reasoning steps in CoT significantly enhanced multi-step computational deduction.
